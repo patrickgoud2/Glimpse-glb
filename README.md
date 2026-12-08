@@ -1,7 +1,7 @@
 <div align="center">
   <img src="images/logo2.png" alt="Glimpse GLB Logo" width="200" height="auto" />
   <h1>Glimpse GLB</h1>
-  <p><strong>The Essential GLB Viewer for Meta Quest 3</strong></p>
+  <p><strong>A 3D model viewer for Meta Quest</strong></p>
   
   <p>
     <a href="https://github.com/patrickgoud2/Glimpse-glb/issues">
@@ -19,7 +19,7 @@
     <a href="#-key-features">Features</a> •
     <a href="#-getting-started">Getting Started</a> •
     <a href="#-controls">Controls</a> •
-    <a href="#-roadmap">Roadmap</a> •
+    <a href="#-whats-next">What's next</a> •
     <a href="#-support-development">Support</a>
   </p>
 </div>
@@ -28,20 +28,24 @@
 
 ## 🥽 About Glimpse GLB
 
-**Visualize your 3D assets in standalone VR & Mixed Reality.**
+**Your 3D model, standing in front of you.**
 
-Getting 3D models onto a standalone headset can be a friction-heavy process. **Glimpse GLB** removes the barriers. We standardized on the **GLB format** because it is the industry leader for portability—embedding textures, materials, and animations into a single, efficient file.
+Open your own files on the headset and walk around them: on your real table, at life size, or from the inside. In mixed reality or VR, with your hands or the controllers.
+
+Supported files: **GLB, glTF, FBX, OBJ, STL, PLY and ZIP**. GLB works best, because textures, materials and animations travel in one file.
 
 **Privacy First:** No cloud storage and no account of ours needed. Your models stay on your device. Anonymous usage statistics are only sent if you agree, and you can turn them off at any time. See the [privacy policy](https://glimpse-glb.com/privacy.html).
 
 ## ✨ Key Features
 
-* **📂 Local First Workflow:** Load models directly from your headset's storage. No need to type long URLs.
-* **👁️ Mixed Reality (Passthrough):** View your models in your physical room using the Quest 3's high-res color passthrough.
-* **🏗️ Studio Environments:** Switch between AR mode, Skyboxes, or a professional Studio lighting setup.
-* **📏 Precision Scaling:** Toggle instantly between 'Tabletop Mode' for inspection and '1:1 Scale' for real-world context.
-* **💎 High-Fidelity Rendering:** Full support for PBR materials (albedo, metalness, roughness) and lightmaps.
-* **🎬 Animation Support:** Playback controls for animated GLB files.
+* **📐 Three view modes:** on a table, life size (1:1), or walk through for buildings and interiors.
+* **👁️ Your room, a sky or a studio:** mixed reality on your own tables, open skies, or a virtual set.
+* **✋ Hands or controllers:** pick models up, and use both hands to scale and turn them.
+* **🧩 Parts & materials:** browse the parts of a model, hide or isolate them, and try other colors, metal and roughness.
+* **📏 Measure:** measure between two spots, or show a model's dimensions in metric or imperial.
+* **☀️ Light and shadows:** light from the sky or from a sun you can move.
+* **🎬 Animations:** play and scrub the animations in your file.
+* **💾 Saved scenes:** arrange several models and open the scene again later.
 
 ## 🚀 Getting Started
 
@@ -53,32 +57,27 @@ Glimpse GLB is available directly on the **Meta Horizon Store**. You can install
 > **[Click here to download Glimpse GLB](https://www.meta.com/nl-nl/experiences/glimpse-glb/25467602739525995/)**
 
 ### 2. Loading Models
-Glimpse GLB looks for files in your headset's `Download` folder. Here is the easiest way to get them there:
+Open the **Library** from the wrist menu. You can try the examples, or load your own files:
 
-* **Google Drive / Cloud:** Open the Quest Browser, log into your Drive, and download the file.
-* **Sketchfab:** Browse Sketchfab in the Quest Browser and download the `.glb` file.
-* **USB Transfer:** Connect your Quest to your PC via USB and drag files into the `Download` folder.
+* **Wi-Fi upload:** open the address shown in the headset on your computer or phone and drop the file there.
+* **Quest Browser:** download a file from your cloud drive or a model site such as Sketchfab.
+* **USB cable:** copy files into the `Download` folder of your Quest.
 
 ## 🎮 Controls
 
-| Action | Input | Description |
+| Action | Hands | Controllers |
 | :--- | :--- | :--- |
-| **Teleport** | Right Joystick | Push forward to aim, release to teleport. Tilt to turn. |
-| **Move / Walk** | Left Joystick | Smooth locomotion. |
-| **Interact** | Triggers | Use UI buttons or grab sliders. |
-| **Move UI** | Grip Button | Hold to grab and rearrange UI panels. |
-| **Toggle UI** | B Button | Instantly hide or show all menus for a clean view. |
-| **Reset View** | Start Point | Click the "Start Point" button in the menu to reset position. |
+| **Open the menu** | Turn your left palm toward you and look at it | Tilt the left controller toward you |
+| **Choose a button** | Poke it, or point and pinch | Point and pull the trigger |
+| **Move a model** | Pinch or grab it | Hold the grip button |
+| **Scale and turn** | Grab with both hands: pull apart, twist | Grip with both controllers |
+| **Teleport** | Point with your index finger, then pinch | Push the thumbstick forward and release |
 
-## 🗺️ Roadmap
+You can move the menu to your right wrist in Settings.
 
-We are actively developing Glimpse GLB from a hobby project into a professional tool.
-Check out our [Project Board](https://github.com/users/patrickgoud2/projects/1) for live updates.
+## 🗺️ What's next
 
-- [ ] **Hand Tracking 2.0:** Ditch the controllers and use natural gestures.
-- [ ] **Multi-Model Staging:** Load multiple GLB files to build a scene.
-- [ ] **Hierarchy Explorer:** View and toggle parts of the model node structure.
-- [ ] **Pro Environments:** Exclusive studio lighting setups.
+See the [Project Board](https://github.com/users/patrickgoud2/projects/1), or tell us what you would like to see.
 
 ## 🤝 Support & Feedback
 
