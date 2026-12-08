@@ -1,0 +1,101 @@
+/* Home page. Same colours as the app's panels. Used by the home, support and privacy pages. */
+:root {
+    --bg: #101014;
+    --card: #1b1c22;
+    --line: #2c3037;
+    --mint: #61ccae;
+    --mint-dark: #1f3a33;
+    --text: #f3f5f6;
+    --muted: #a7afb8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 Inter, system-ui, sans-serif; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+.top { position: sticky; top: 0; z-index: 5; background: rgba(16, 16, 20, .88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top-row { display: flex; align-items: center; gap: 24px; height: 68px; }
+.brand { font-weight: 800; font-size: 1.2rem; white-space: nowrap; }
+.brand span { color: var(--mint); }
+.top nav { display: flex; gap: 22px; margin-left: auto; color: var(--muted); font-size: .95rem; }
+.top nav a:hover { color: var(--text); }
+
+.btn { display: inline-block; background: var(--mint); color: #0c1a16; font-weight: 700; padding: 13px 24px; border-radius: 10px; }
+.btn:hover { filter: brightness(1.08); }
+.btn.small { padding: 9px 16px; font-size: .9rem; white-space: nowrap; }
+.btn.ghost { background: var(--line); color: var(--text); font-weight: 600; }
+
+.hero { position: relative; isolation: isolate; overflow: hidden; padding: 130px 0 110px; text-align: center; text-shadow: 0 1px 14px rgba(0,0,0,.65); }
+.hero-video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(16,16,20,.62), rgba(16,16,20,.5) 60%, var(--bg)); }
+.eyebrow { color: var(--mint); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; font-size: .8rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: 1.08; font-weight: 800; margin: 14px 0 20px; text-wrap: balance; }
+.lead { font-size: 1.15rem; max-width: 620px; margin: 0 auto 30px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.hero .btn { text-shadow: none; }
+.formats { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; list-style: none; margin-top: 34px; }
+.formats li { background: rgba(16,16,20,.7); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: .82rem; font-weight: 600; }
+
+.block { padding-top: 90px; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); line-height: 1.2; text-align: center; text-wrap: balance; margin-bottom: 10px; }
+.sub { color: var(--muted); text-align: center; margin-bottom: 8px; }
+.grid { display: grid; gap: 18px; margin-top: 32px; }
+.two { grid-template-columns: repeat(2, 1fr); }
+.three { grid-template-columns: repeat(3, 1fr); }
+.four { grid-template-columns: repeat(4, 1fr); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.card h3 { font-size: 1.12rem; margin-bottom: 6px; }
+.card p { color: var(--muted); }
+.card .actions { justify-content: flex-start; margin-top: 18px; }
+.shot { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; margin-bottom: 18px; background: #000; }
+.step b { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--mint-dark); color: var(--mint); margin-bottom: 14px; }
+
+.panel { margin-top: 32px; }
+.panel + .panel { margin-top: 18px; }
+.wide { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; }
+.more { margin-top: 24px; }
+.panel img { width: 100%; height: auto; border-radius: 18px; }
+.skies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+.skies figure { position: relative; }
+.skies img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 12px; }
+.skies figcaption { position: absolute; left: 10px; bottom: 8px; font-size: .82rem; font-weight: 600; text-shadow: 0 1px 6px #000; }
+
+.photos img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; }
+.video { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.video:hover { border-color: var(--mint); }
+.video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.video span { display: block; padding: 12px 14px; font-size: .9rem; font-weight: 600; line-height: 1.4; }
+.center { text-align: center; margin-top: 26px; }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 90px; padding: 26px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.foot a { margin-left: 18px; }
+.foot a:hover { color: var(--text); }
+
+.doc { max-width: 780px; padding-top: 56px; }
+.doc h1 { font-size: clamp(2rem, 5vw, 2.8rem); text-align: center; margin: 0 0 6px; }
+.doc article h3 { font-size: 1.35rem; margin: 38px 0 10px; }
+.doc article h4 { font-size: 1.05rem; margin: 22px 0 6px; }
+.doc article p, .doc article li { color: #c9ced4; }
+.doc article p { margin-bottom: 12px; }
+.doc article ul, .doc article ol { padding-left: 22px; margin-bottom: 12px; }
+.doc article li { margin-bottom: 6px; }
+.doc article a:not(.btn) { color: var(--mint); text-decoration: underline; }
+.doc hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.doc .card h4 { margin-top: 0; }
+.doc .card .btn { margin-top: 6px; }
+.embed { aspect-ratio: 16 / 9; margin: 16px 0; }
+.embed iframe { width: 100%; height: 100%; border: 0; border-radius: 14px; }
+
+@media (max-width: 860px) {
+    .top nav { display: none; }
+    .top .btn { margin-left: auto; }
+    .two, .three { grid-template-columns: 1fr; }
+    .four, .skies { grid-template-columns: repeat(2, 1fr); }
+    .photos { grid-template-columns: 1fr; }
+    .hero { padding: 80px 0 70px; }
+    .foot a { margin: 0 18px 0 0; }
+}
