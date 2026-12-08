@@ -4,466 +4,167 @@
     <meta name="google-site-verification" content="RhLmaU_P08wY4AKnQX7R-oVHyxd0PD5qjVI_t1P055w" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Glimpse 3D | Meta Quest Model Viewer</title>
-    <meta name="description" content="Visualize GLB, FBX, OBJ, and STL assets in standalone VR & Mixed Reality on the Meta Quest.">
+    <title>Glimpse GLB | 3D model viewer for Meta Quest</title>
+    <meta name="description" content="Open your own GLB, glTF, FBX, OBJ, STL, PLY and ZIP models on Meta Quest. See them on your table, at life size or from the inside, in mixed reality or VR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <!-- Background atmospheric effects -->
-    <div class="bg-effects">
-        <div class="glow orb-1"></div>
-        <div class="glow orb-2"></div>
-        <div class="grid-overlay"></div>
-    </div>
-
-    <!-- Navigation -->
-    <header class="navbar" id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <span class="logo-icon"></span>
-                Glimpse <span class="logo-highlight">3D</span>
-            </a>
-            <nav class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#showcase">Videos</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#roadmap">Roadmap</a>
-                <a href="#support">Support</a>
+    <header class="top">
+        <div class="wrap top-row">
+            <a href="#" class="brand">Glimpse <span>GLB</span></a>
+            <nav>
+                <a href="#sizes">Sizes</a>
+                <a href="#spaces">Spaces</a>
+                <a href="#tools">Tools</a>
+                <a href="#videos">Videos</a>
+                <a href="support.html">Support</a>
             </nav>
-            <a href="https://www.meta.com/nl-nl/experiences/glimpse-glb/25467602739525995/" target="_blank" class="btn btn-primary nav-btn">Get on Meta Quest</a>
-            <button class="mobile-menu-btn" aria-label="Toggle Menu">
-                <span></span><span></span><span></span>
-            </button>
+            <a class="btn small" href="https://www.meta.com/nl-nl/experiences/glimpse-glb/25467602739525995/" target="_blank" rel="noopener">Get it on Meta Quest</a>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="container hero-container pb-x">
-                <div class="hero-content fade-in-up">
-                    <div class="badge">Meta Quest Exclusive</div>
-                    <h1 class="hero-title">Your Essential<br><span class="text-gradient">3D Model Viewer</span><br>in Virtual Reality</h1>
-                    <p class="hero-subtitle">Visualize GLB, FBX, OBJ, and STL assets in standalone VR & Mixed Reality. No cables required. No cloud dependencies.</p>
-                    <div class="hero-cta">
-                        <a href="https://www.meta.com/nl-nl/experiences/glimpse-glb/25467602739525995/" target="_blank" class="btn btn-primary btn-lg shine-effect">
-                            Download Now
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-                        </a>
-                        <a href="#showcase" class="btn btn-secondary btn-lg">
-                            Watch Demos
-                        </a>
-                    </div>
+        <section class="hero">
+            <video class="hero-video" muted loop playsinline preload="none" poster="assets/quest/hero.jpg" aria-label="Glimpse GLB on Meta Quest: a car on a real table, in a studio, a house from inside and a car at life size"><source src="assets/quest/hero.mp4" type="video/mp4"></video>
+            <div class="wrap">
+                <p class="eyebrow">For Meta Quest</p>
+                <h1>Your 3D model,<br>standing in front of you.</h1>
+                <p class="lead">Open your own files on the headset and walk around them: on your real table, at life size, or from the inside.</p>
+                <div class="actions">
+                    <a class="btn" href="https://www.meta.com/nl-nl/experiences/glimpse-glb/25467602739525995/" target="_blank" rel="noopener">Get it on Meta Quest</a>
+                    <a class="btn ghost" href="#videos">Watch it work</a>
                 </div>
-                <div class="hero-visual fade-in-up delay-2">
-                    <div class="glass-card visual-card">
-                        <div class="status-bar">
-                            <span class="status-dot red"></span><span class="status-dot yellow"></span><span class="status-dot green"></span>
-                        </div>
-                        <div class="visual-content">
-                            <!-- Visual representation of the app -->
-                            <div class="wireframe-model">
-                                <div class="cube loader">
-                                    <div class="face front">GLB</div>
-                                    <div class="face back">FBX</div>
-                                    <div class="face right">OBJ</div>
-                                    <div class="face left">STL</div>
-                                    <div class="face top"></div>
-                                    <div class="face bottom"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <ul class="formats">
+                    <li>GLB</li><li>glTF</li><li>FBX</li><li>OBJ</li><li>STL</li><li>PLY</li><li>ZIP</li>
+                </ul>
             </div>
         </section>
 
-        <!-- Features Section -->
-        <section class="features section" id="features">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Core Capabilities</h2>
-                    <p class="section-desc">Built for professionals and enthusiasts alike. Everything you need for efficient 3D inspection.</p>
-                </div>
-
-                <div class="features-grid">
-                    <div class="feature-card glass tilt-effect fade-in fade-up">
-                        <div class="feature-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 5 18 3-9h5"/></svg>
-                        </div>
-                        <h3>High-Fidelity</h3>
-                        <p>Support for albedo, metalness, roughness, and lightmaps for ultra-realistic rendering directly on your standalone headset.</p>
-                    </div>
-
-                    <div class="feature-card glass tilt-effect fade-in fade-up delay-1">
-                        <div class="feature-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
-                        </div>
-                        <h3>Animation & Morphs</h3>
-                        <p>Experience full control over complex skeletal animations and detailed Morph Targets (Blend Shapes).</p>
-                    </div>
-
-                    <div class="feature-card glass tilt-effect fade-in fade-up delay-2">
-                        <div class="feature-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
-                        </div>
-                        <h3>Mixed Reality</h3>
-                        <p>Toggle Passthrough dynamically to place your 3D objects directly in your living room or office space.</p>
-                    </div>
-
-                    <div class="feature-card glass tilt-effect fade-in fade-up delay-3">
-                        <div class="feature-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m3 15 2 2 4-4"/></svg>
-                        </div>
-                        <h3>Multi-Format Support</h3>
-                        <p>Fully supporting FBX (Rigged), OBJ (Static), and STL (3D Printing) alongside the standard GLB format.</p>
-                    </div>
-                </div>
+        <section class="wrap block" id="sizes">
+            <h2>One model, three ways to look at it</h2>
+            <p class="sub">Switch at any time in the Model panel.</p>
+            <div class="grid three">
+                <article class="card">
+                    <video class="shot" muted loop playsinline preload="none" poster="assets/quest/table.jpg" aria-label="A car model on a real table, picked up with two hands"><source src="assets/quest/table.mp4" type="video/mp4"></video>
+                    <h3>On the table</h3>
+                    <p>It lands on the table in front of you, small enough to fit.</p>
+                </article>
+                <article class="card">
+                    <video class="shot" muted loop playsinline preload="none" poster="assets/quest/lifesize.jpg" aria-label="A car at life size"><source src="assets/quest/lifesize.mp4" type="video/mp4"></video>
+                    <h3>Life size</h3>
+                    <p>True 1:1 on the floor. Walk around it and check the proportions.</p>
+                </article>
+                <article class="card">
+                    <video class="shot" muted loop playsinline preload="none" poster="assets/quest/walk.jpg" aria-label="Walking through a house"><source src="assets/quest/walk.mp4" type="video/mp4"></video>
+                    <h3>Walk through</h3>
+                    <p>1:1 with you standing inside. Made for buildings and interiors.</p>
+                </article>
             </div>
         </section>
 
-        <!-- Showcase / Video Section -->
-        <section class="showcase section" id="showcase">
-            <div class="container">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">See Glimpse in Action</h2>
-                    <p class="section-desc">Watch how Glimpse streamlines your 3D workflow and enables mixed reality visualization.</p>
-                </div>
-
-                <div class="video-grid">
-                    <!-- Video Card 1 -->
-                    <div class="video-card glass fade-in">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/4uBXCP-bDuM/hqdefault.jpg')" data-gif="assets/4uBXCP-bDuM.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">6:29</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Finally! The Easiest Way to View 3D Models on Meta Quest</h3>
-                            <a href="https://youtu.be/4uBXCP-bDuM" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 2 -->
-                    <div class="video-card glass fade-in delay-1">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/o1g9DUkBI7g/hqdefault.jpg')" data-gif="assets/o1g9DUkBI7g.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">2:51</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Glimpse GLB Tutorial</h3>
-                            <a href="https://youtu.be/o1g9DUkBI7g" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 3 -->
-                    <div class="video-card glass fade-in delay-2">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/0zk_73ZITiA/hqdefault.jpg')" data-gif="assets/0zk_73ZITiA.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">1:41</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Mixed reality with custom 3D models on Meta Quest 3</h3>
-                            <a href="https://youtu.be/0zk_73ZITiA" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 4 -->
-                    <div class="video-card glass fade-in">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/UwnLiUpsmUk/hqdefault.jpg')" data-gif="assets/UwnLiUpsmUk.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">1:41</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Different lighting methods in Glimpse GLB</h3>
-                            <a href="https://youtu.be/UwnLiUpsmUk" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 5 -->
-                    <div class="video-card glass fade-in delay-1">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/qfGhpy7vPtg/hqdefault.jpg')" data-gif="assets/qfGhpy7vPtg.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">1:01</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Moving, rotating and scaling objects in Glimpse GLB</h3>
-                            <a href="https://youtu.be/qfGhpy7vPtg" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 6 -->
-                    <div class="video-card glass fade-in delay-2">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/5LWB3W06x-g/hqdefault.jpg')" data-gif="assets/5LWB3W06x-g.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">0:56</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Viewing animated and rigged characters on the Meta Quest 3</h3>
-                            <a href="https://youtu.be/5LWB3W06x-g" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 7 -->
-                    <div class="video-card glass fade-in">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/ulNpjjcuTco/hqdefault.jpg')" data-gif="assets/ulNpjjcuTco.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">1:43</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Glimpse GLB navigation in Meta Quest 3</h3>
-                            <a href="https://youtu.be/ulNpjjcuTco" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-
-                    <!-- Video Card 8 -->
-                    <div class="video-card glass fade-in delay-1">
-                        <div class="video-thumbnail" style="background-image: url('https://img.youtube.com/vi/JfZbP3W_88U/hqdefault.jpg')" data-gif="assets/JfZbP3W_88U.gif">
-                            <div class="play-btn"></div>
-                            <div class="duration">1:40</div>
-                        </div>
-                        <div class="video-info">
-                            <h3>Animated objects from Blender to the Meta Quest</h3>
-                            <a href="https://youtu.be/JfZbP3W_88U" target="_blank" class="watch-link">Watch on YouTube ↗</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="cta-center fade-in">
-                     <a href="https://www.youtube.com/@glimpse-glb" target="_blank" class="btn btn-outline btn-lg">View All Tutorials</a>
-                </div>
+        <section class="wrap block" id="load">
+            <h2>Getting your files in is easy</h2>
+            <div class="grid three">
+                <article class="card step"><b>1</b><h3>Send it over Wi-Fi</h3><p>Open the address shown in the headset on your computer or phone and drop the file there.</p></article>
+                <article class="card step"><b>2</b><h3>Or use Downloads</h3><p>Copy files to the Quest with a cable, or download them in the Quest browser.</p></article>
+                <article class="card step"><b>3</b><h3>Pick it up</h3><p>Use your hands or the controllers. Grab with both hands to scale and turn.</p></article>
             </div>
         </section>
 
-        <!-- Gallery Section -->
-        <section class="gallery section" id="gallery">
-            <div class="container container-lg">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">Visual Showcase</h2>
-                    <p class="section-desc">Experience Glimpse 3D through real in-app screenshots captured directly on Meta Quest.</p>
-                </div>
-
-                <div class="gallery-grid">
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-1.jpg">
-                        <img src="assets/gallery/gallery-1.jpg" alt="Glimpse XR Screenshot 1" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-2.jpg">
-                        <img src="assets/gallery/gallery-2.jpg" alt="Glimpse XR Screenshot 2" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-3.jpg">
-                        <img src="assets/gallery/gallery-3.jpg" alt="Glimpse XR Screenshot 3" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-4.jpg">
-                        <img src="assets/gallery/gallery-4.jpg" alt="Glimpse XR Screenshot 4" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-5.jpg">
-                        <img src="assets/gallery/gallery-5.jpg" alt="Glimpse XR Screenshot 5" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-6.jpg">
-                        <img src="assets/gallery/gallery-6.jpg" alt="Glimpse XR Screenshot 6" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-7.jpg">
-                        <img src="assets/gallery/gallery-7.jpg" alt="Glimpse XR Screenshot 7" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-8.jpg">
-                        <img src="assets/gallery/gallery-8.jpg" alt="Glimpse XR Screenshot 8" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-9.jpg">
-                        <img src="assets/gallery/gallery-9.jpg" alt="Glimpse XR Screenshot 9" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-10.jpg">
-                        <img src="assets/gallery/gallery-10.jpg" alt="Glimpse XR Screenshot 10" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-11.jpg">
-                        <img src="assets/gallery/gallery-11.jpg" alt="Glimpse XR Screenshot 11" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-12.jpg">
-                        <img src="assets/gallery/gallery-12.jpg" alt="Glimpse XR Screenshot 12" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-13.jpg">
-                        <img src="assets/gallery/gallery-13.jpg" alt="Glimpse XR Screenshot 13" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-14.jpg">
-                        <img src="assets/gallery/gallery-14.jpg" alt="Glimpse XR Screenshot 14" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-15.jpg">
-                        <img src="assets/gallery/gallery-15.jpg" alt="Glimpse XR Screenshot 15" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-16.jpg">
-                        <img src="assets/gallery/gallery-16.jpg" alt="Glimpse XR Screenshot 16" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-17.jpg">
-                        <img src="assets/gallery/gallery-17.jpg" alt="Glimpse XR Screenshot 17" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-18.jpg">
-                        <img src="assets/gallery/gallery-18.jpg" alt="Glimpse XR Screenshot 18" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-19.jpg">
-                        <img src="assets/gallery/gallery-19.jpg" alt="Glimpse XR Screenshot 19" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-20.jpg">
-                        <img src="assets/gallery/gallery-20.jpg" alt="Glimpse XR Screenshot 20" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-21.jpg">
-                        <img src="assets/gallery/gallery-21.jpg" alt="Glimpse XR Screenshot 21" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-22.jpg">
-                        <img src="assets/gallery/gallery-22.jpg" alt="Glimpse XR Screenshot 22" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-23.jpg">
-                        <img src="assets/gallery/gallery-23.jpg" alt="Glimpse XR Screenshot 23" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in" data-src="assets/gallery/gallery-24.jpg">
-                        <img src="assets/gallery/gallery-24.jpg" alt="Glimpse XR Screenshot 24" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-1" data-src="assets/gallery/gallery-25.jpg">
-                        <img src="assets/gallery/gallery-25.jpg" alt="Glimpse XR Screenshot 25" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                    <div class="gallery-item glass fade-in delay-2" data-src="assets/gallery/gallery-26.jpg">
-                        <img src="assets/gallery/gallery-26.jpg" alt="Glimpse XR Screenshot 26" loading="lazy">
-                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></div>
-                    </div>
-                </div>
-            <!-- Lightbox Modal -->
-            <div class="lightbox" id="lightbox">
-                <div class="lightbox-close">&times;</div>
-                <img class="lightbox-content" id="lightbox-img" src="" alt="Enlarged screenshot">
+        <section class="wrap block" id="spaces">
+            <h2>Put it in your room, under a sky or in a studio</h2>
+            <p class="sub">Mixed reality with your own tables, 21 skies plus a sun you can move, and 6 virtual sets.</p>
+            <figure class="panel">
+                <img src="assets/space-panel.jpg" alt="The Space panel in Glimpse GLB: your room, open sky or virtual set, with a grid of skies" width="2080" height="1080" loading="lazy">
+            </figure>
+            <figure class="panel">
+                <video class="wide" muted loop playsinline preload="none" poster="assets/quest/studio.jpg" aria-label="A car in the photo studio set"><source src="assets/quest/studio.mp4" type="video/mp4"></video>
+            </figure>
+            <div class="skies">
+                <figure><img src="assets/skies/showroom.jpg" alt="Showroom sky" loading="lazy"><figcaption>Showroom</figcaption></figure>
+                <figure><img src="assets/skies/garage.jpg" alt="Garage sky" loading="lazy"><figcaption>Garage</figcaption></figure>
+                <figure><img src="assets/skies/mountains.jpg" alt="Mountains sky" loading="lazy"><figcaption>Mountains</figcaption></figure>
+                <figure><img src="assets/skies/jungle.jpg" alt="Jungle sky" loading="lazy"><figcaption>Jungle</figcaption></figure>
+                <figure><img src="assets/skies/desert.jpg" alt="Desert sky" loading="lazy"><figcaption>Desert</figcaption></figure>
+                <figure><img src="assets/skies/tokyo.jpg" alt="Tokyo Neon sky" loading="lazy"><figcaption>Tokyo Neon</figcaption></figure>
             </div>
         </section>
 
-        <!-- Development Roadmap Section -->
-        <section class="roadmap section bg-overlay" id="roadmap">
-            <div class="container container-sm">
-                <div class="section-header fade-in">
-                    <h2 class="section-title">The Future of Glimpse</h2>
-                    <p class="section-desc">Glimpse is evolving from a hobby project into a professional tool. Here's what's coming to the Pro version.</p>
-                </div>
-                
-                <div class="roadmap-timeline">
-                    <div class="timeline-item fade-in">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <h4>Hands-Free Manipulation</h4>
-                            <p>Hand Tracking 2.0 integration to ditch controllers and manipulate objects with natural gestures.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item fade-in">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <h4>Multi-Model Staging</h4>
-                            <p>Load, arrange, and compose multiple 3D files to create complete scenes directly in stand-alone VR.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item fade-in">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <h4>Hierarchy Explorer</h4>
-                            <p>Deep dive into your 3D model's node structure with granular visibility toggles to inspect individual parts.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item fade-in">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <h4>Pro Environments</h4>
-                            <p>Exclusive access to studio-grade lighting setups to showcase products with unmatched fidelity.</p>
-                        </div>
-                    </div>
-                </div>
+        <section class="wrap block" id="tools">
+            <h2>More than looking</h2>
+            <div class="grid three">
+                <article class="card">
+                    <video class="shot" muted loop playsinline preload="none" poster="assets/quest/materials.jpg" aria-label="Changing the paint of a car in the Materials panel"><source src="assets/quest/materials.mp4" type="video/mp4"></video>
+                    <h3>Parts &amp; materials</h3>
+                    <p>Browse the parts of a model, hide or isolate them, and try other colors, metal and roughness.</p>
+                </article>
+                <article class="card">
+                    <img class="shot" src="assets/quest/measure.jpg" alt="A car with its dimensions shown on the floor" loading="lazy">
+                    <h3>Measure</h3>
+                    <p>Pinch on two spots to measure a model, a table or the floor, or show the model's dimensions.</p>
+                </article>
+                <article class="card">
+                    <video class="shot" muted loop playsinline preload="none" poster="assets/quest/animation.jpg" aria-label="An animated drone"><source src="assets/quest/animation.mp4" type="video/mp4"></video>
+                    <h3>Animations</h3>
+                    <p>Play and scrub the animations in your file, and light it with the sky or the sun, with shadows.</p>
+                </article>
+            </div>
+            <p class="sub more">Arrange several models together and save the scene to open it again later.</p>
+        </section>
+
+        <section class="wrap block" id="gallery">
+            <h2>Captured in the headset</h2>
+            <div class="grid three photos">
+                <img src="assets/quest/shot-studio.jpg" alt="A car in the photo studio" loading="lazy">
+                <img src="assets/quest/shot-drone.jpg" alt="A drone under an open sky" loading="lazy">
+                <img src="assets/quest/shot-lifesize.jpg" alt="A car on an open floor" loading="lazy">
             </div>
         </section>
 
-        <!-- Support Section -->
-        <section class="support section" id="support">
-            <div class="container">
-                <div class="support-grid">
-                    <div class="support-info fade-in">
-                        <h2 class="section-title text-left">Help shape the app</h2>
-                        <p>Glimpse is built with passion in my spare time through invaluable user feedback. If this tool improved your workflow, consider supporting the project to fuel the next update.</p>
-                        
-                        <div class="support-buttons mt-4">
-                            <a href="https://github.com/patrickgoud2/Glimpse-glb/issues/new?template=feature_request.md" target="_blank" class="btn btn-secondary">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-                                Request Feature
-                            </a>
-                            <a href="https://github.com/patrickgoud2/Glimpse-glb/issues/new?template=bug_report.md" target="_blank" class="btn btn-secondary">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="8" rx="2"/><path d="M3 10h18"/></svg>
-                                Report Bug
-                            </a>
-                        </div>
+        <section class="wrap block" id="videos">
+            <h2>Videos</h2>
+            <div class="grid four">
+                <a class="video" href="https://youtu.be/4uBXCP-bDuM" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/4uBXCP-bDuM/hqdefault.jpg" alt="" loading="lazy"><span>The easiest way to view 3D models on Meta Quest</span></a>
+                <a class="video" href="https://youtu.be/qfGhpy7vPtg" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/qfGhpy7vPtg/hqdefault.jpg" alt="" loading="lazy"><span>Moving, rotating and scaling models</span></a>
+                <a class="video" href="https://youtu.be/5LWB3W06x-g" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/5LWB3W06x-g/hqdefault.jpg" alt="" loading="lazy"><span>Animated and rigged characters</span></a>
+                <a class="video" href="https://youtu.be/JfZbP3W_88U" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/JfZbP3W_88U/hqdefault.jpg" alt="" loading="lazy"><span>Animated objects from Blender to Quest</span></a>
+            </div>
+            <p class="center"><a class="btn ghost" href="https://www.youtube.com/@glimpse-glb" target="_blank" rel="noopener">All videos on YouTube</a></p>
+        </section>
+
+        <section class="wrap block">
+            <div class="grid two">
+                <article class="card">
+                    <h3>Help shape the app</h3>
+                    <p>Glimpse is made by one person, in spare time. Ideas and bug reports decide what comes next.</p>
+                    <div class="actions">
+                        <a class="btn ghost" href="https://github.com/patrickgoud2/Glimpse-glb/issues/new?template=feature_request.md" target="_blank" rel="noopener">Request a feature</a>
+                        <a class="btn ghost" href="https://github.com/patrickgoud2/Glimpse-glb/issues/new?template=bug_report.md" target="_blank" rel="noopener">Report a bug</a>
                     </div>
-                    
-                    <div class="donation-card glass fade-in delay-1">
-                        <div class="coffee-icon">☕</div>
-                        <h3>Support the Creator</h3>
-                        <p>If Glimpse has been useful to you, a coffee goes a long way in supporting late-night coding sessions.</p>
-                        <div class="donation-links">
-                            <a href="https://www.buymeacoffee.com/patrickgoud" target="_blank" class="btn btn-coffee w-full">Buy me a Coffee</a>
-                            <a href="https://ko-fi.com/patrickgoud" target="_blank" class="btn btn-kofi w-full">Support on Ko-fi</a>
-                        </div>
+                </article>
+                <article class="card">
+                    <h3>Support the creator</h3>
+                    <p>If Glimpse is useful to you, a coffee goes a long way.</p>
+                    <div class="actions">
+                        <a class="btn ghost" href="https://www.buymeacoffee.com/patrickgoud" target="_blank" rel="noopener">Buy me a coffee</a>
+                        <a class="btn ghost" href="https://ko-fi.com/patrickgoud" target="_blank" rel="noopener">Ko-fi</a>
                     </div>
-                </div>
+                </article>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-top">
-                <div class="footer-brand">
-                    <a href="#" class="logo">
-                        <span class="logo-icon"></span>
-                        Glimpse <span class="logo-highlight">3D</span>
-                    </a>
-                    <p>The essential 3D model viewer for Meta Quest.<br>Built with passion for the MR community.</p>
-                </div>
-                <div class="footer-links">
-                    <div class="link-group">
-                        <h4>Resources</h4>
-                        <a href="https://github.com/users/patrickgoud2/projects/1" target="_blank">Roadmap Board</a>
-                        <a href="support.html">Support Center</a>
-                        <a href="privacy.html">Privacy Policy</a>
-                    </div>
-                    <div class="link-group">
-                        <h4>Connect</h4>
-                        <a href="https://github.com/patrickgoud2/Glimpse-glb" target="_blank">GitHub</a>
-                        <a href="https://x.com" target="_blank">Twitter</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Glimpse 3D. All rights reserved.</p>
-                <div class="credits">Designed & Developed locally.</div>
-            </div>
-        </div>
+    <footer class="wrap foot">
+        <span>&copy; 2026 Glimpse GLB</span>
+        <span>
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy policy</a>
+            <a href="https://github.com/patrickgoud2/Glimpse-glb" target="_blank" rel="noopener">GitHub</a>
+        </span>
     </footer>
-
-    <script src="main.js"></script>
+    <script src="site.js"></script>
 </body>
 </html>
