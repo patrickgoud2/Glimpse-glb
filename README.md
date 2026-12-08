@@ -32,7 +32,7 @@
 
 Getting 3D models onto a standalone headset can be a friction-heavy process. **Glimpse GLB** removes the barriers. We standardized on the **GLB format** because it is the industry leader for portability—embedding textures, materials, and animations into a single, efficient file.
 
-**Privacy First:** No clouds, no accounts, no tracking. Your models stay on your device.
+**Privacy First:** No cloud storage and no account of ours needed. Your models stay on your device. Anonymous usage statistics are only sent if you agree, and you can turn them off at any time. See the [privacy policy](https://glimpse-glb.com/privacy.html).
 
 ## ✨ Key Features
 
