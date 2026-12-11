@@ -26,20 +26,23 @@
         <h1>Privacy Policy</h1>
         <p class="sub">Glimpse GLB for Meta Quest</p>
         <article>
-            <p><strong>Last Updated:</strong> December 8, 2026</p>
+            <p><strong>Last Updated:</strong> December 11, 2026</p>
 
             <h3>1. Overview</h3>
-            <p><strong>Glimpse GLB</strong> is a 3D model viewer for Meta Quest, made by Patrick Goud (the Netherlands). Your 3D model files and their contents never leave your headset. The app does process a small amount of data: your purchase status for Glimpse Pro, anonymous usage statistics (only if you agree), and settings stored on your headset. This policy explains what, why, and <a href="#delete">how to request deletion of your data</a>.</p>
+            <p><strong>Glimpse GLB</strong> is a 3D model viewer for Meta Quest, made by Patrick Goud (the Netherlands). Your 3D model files and their contents never leave your headset. The app does process a small amount of data: your in-app purchases of Glimpse Pro, anonymous usage statistics (only if you agree), and settings stored on your headset. This policy explains what, why, and <a href="#delete">how to request deletion of your data</a>.</p>
             <hr />
 
             <h3>2. Data we process</h3>
 
-            <h4>2.1 Purchase and entitlement data (Meta Horizon Platform)</h4>
+            <h4 id="iap">2.1 In-app purchases (Meta Horizon Platform feature)</h4>
+            <p>Glimpse GLB uses Meta's In-App Purchases feature to sell the add-on "Glimpse Pro". Through this feature the app collects and processes the following data about you:</p>
             <ul>
-            <li><strong>What:</strong> whether your Meta account is entitled to use the app, and which in-app purchases of this app it owns. For purchases, Meta returns the product code (SKU) with its purchase record (such as a purchase ID and date). The app only reads the product code, to see whether you own "Glimpse Pro". The app does not request your Meta user ID, username or profile.</li>
-            <li><strong>How:</strong> the app asks the Meta Horizon Platform (entitlement check and in-app purchases). Payments are handled entirely by Meta. We never see your payment details.</li>
-            <li><strong>Why:</strong> to unlock Glimpse Pro after you bought it, also after reinstalling or on another headset.</li>
-            <li><strong>Stored:</strong> only a "Pro purchased" flag on your headset. We do not store purchase records on our own servers and do not share them with anyone. As the developer, we can see sales reports and orders in Meta's developer dashboard.</li>
+            <li><strong>Data collected:</strong> your purchase records for this app's add-ons, as returned by Meta: the product code (SKU, "glimpse_pro"), the purchase ID, the date and time of purchase, and whether the purchase is active. These records belong to your Meta account. The app also checks whether your Meta account is entitled to use the app. The app does not request your Meta user ID, username, profile photo, friends, or payment details.</li>
+            <li><strong>How it is used:</strong> only to unlock Glimpse Pro after you buy it, and to restore it after reinstalling or on another headset. When you tap "Buy", Meta shows its own purchase screen and handles the payment entirely. We never see your card or payment details.</li>
+            <li><strong>Where it is stored:</strong> on your headset the app saves only a "Pro purchased" flag. The purchase records themselves are kept by Meta. As the developer we can see orders and sales reports for this app in Meta's developer dashboard; we do not copy them to our own servers.</li>
+            <li><strong>Shared with:</strong> nobody. We do not sell or share purchase data. If you agreed to anonymous statistics, Unity receives only "bought Pro: yes or no", without any purchase ID (see 2.2).</li>
+            <li><strong>Retention:</strong> the flag on your headset is kept until you uninstall the app or clear its data. Purchase records are kept by Meta as long as you own the add-on, because Meta needs them to give you access.</li>
+            <li><strong>Deletion:</strong> you can ask us at any time to delete your purchase data. See <a href="#delete">section 6</a>.</li>
             </ul>
 
             <h4>2.2 Anonymous usage statistics (only with your consent)</h4>
@@ -64,28 +67,29 @@
 
             <h3>4. Third-party services</h3>
             <ul>
-            <li><strong>Meta Horizon Platform:</strong> entitlement check and in-app purchases (see 2.1). Meta's own privacy policy applies to data you share with Meta.</li>
+            <li><strong>Meta Horizon Platform:</strong> entitlement check and in-app purchases (see 2.1); payments and purchase records are handled by Meta. Meta's own privacy policy applies to data you share with Meta.</li>
             <li><strong>Unity Analytics:</strong> anonymous usage statistics, only with your consent (see 2.2).</li>
             </ul>
             <p>We do not use other analytics, advertising or tracking services, and we do not sell your data.</p>
 
             <h3>5. Legal basis and retention</h3>
-            <p>Purchase status is used to provide the service you bought. Statistics are based on your consent. Statistics are kept only as long as needed to improve the app and are not linked to your identity.</p>
+            <p>In-app purchase data is used to provide the add-on you bought. Statistics are based on your consent. Statistics are kept only as long as needed to improve the app and are not linked to your identity.</p>
 
             <h3 id="delete">6. How to request deletion of your data</h3>
-            <p>Anyone can ask us to delete their data, free of charge:</p>
+            <p>Anyone can ask us to delete their data, free of charge. This covers all data described in this policy: in-app purchase data, usage statistics, and your emails to us.</p>
             <ol>
             <li>Send an email to <!--email_off--><a href="mailto:info@glimpse-glb.com?subject=Delete%20my%20data">info@glimpse-glb.com</a><!--/email_off--> with the subject "Delete my data".</li>
-            <li>For usage statistics, add roughly when you used the app and which headset you have. Statistics are stored under a random installation ID that is not linked to your name or email address, so this helps us find your records.</li>
-            <li>We delete the data we can link to you, including your emails to us, and confirm this within 30 days. If we cannot identify any records as yours, we tell you.</li>
+            <li><strong>For in-app purchase data:</strong> add the purchase ID or the date of purchase from your Meta purchase receipt, so we can find the order. We then ask Meta to delete the purchase records of this app for your account, through Meta's developer support. Please note: once these records are deleted, Glimpse Pro can no longer be restored for your account.</li>
+            <li><strong>For usage statistics:</strong> add roughly when you used the app and which headset you have. Statistics are stored under a random installation ID that is not linked to your name or email address, so this helps us find your records. We delete them through Unity's data deletion tools.</li>
+            <li>We confirm the deletion within 30 days. If we cannot identify any records as yours, we tell you.</li>
             </ol>
-            <h4>Other choices</h4>
+            <h4>Delete data yourself</h4>
             <ul>
-            <li><strong>Turn off statistics:</strong> Settings &rsaquo; Privacy &rsaquo; Anonymous statistics.</li>
-            <li><strong>Delete local data:</strong> uninstall the app, or clear its data on your headset.</li>
-            <li><strong>Purchase records</strong> are held by Meta. To have those deleted, use your Meta account settings or contact Meta.</li>
-            <li><strong>Access to your data:</strong> you can ask what data we hold about you or request a copy. We reply within 30 days.</li>
+            <li><strong>Data on your headset</strong> (including the "Pro purchased" flag): uninstall the app, or clear its data in the headset's settings.</li>
+            <li><strong>Usage statistics:</strong> turn them off in Settings &rsaquo; Privacy &rsaquo; Anonymous statistics.</li>
+            <li><strong>Your Meta purchase history:</strong> you can also contact Meta directly about the purchase records in your Meta account.</li>
             </ul>
+            <p><strong>Access to your data:</strong> you can ask what data we hold about you or request a copy. We reply within 30 days.</p>
 
             <h3>7. Children</h3>
             <p>Glimpse GLB is intended for people aged 13 and older (or the applicable age in their region).</p>
